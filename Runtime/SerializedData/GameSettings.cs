@@ -1,8 +1,8 @@
-using System;
+using ActionCode.AudioSystem;
 
 namespace ActionCode.GameDataSystem
 {
-    [Serializable]
+    [System.Serializable]
     public sealed class GameSettings
     {
         public bool IsGamepadRumble = true;
@@ -16,6 +16,7 @@ namespace ActionCode.GameDataSystem
 
         public void Validate()
         {
+            Audio.Validate();
             if (!HasLanguageCode()) LanguageCode = defaultLanguageCode;
         }
 

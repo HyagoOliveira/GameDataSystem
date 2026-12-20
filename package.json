@@ -21,6 +21,7 @@
     "email": "hyagogow@gmail.com"
   },
   "dependencies": {
+    "com.actioncode.audio-system": "6.0.0",
     "com.actioncode.persistence": "5.0.0"
   }
 }
